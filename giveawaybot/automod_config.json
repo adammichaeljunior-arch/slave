@@ -1,0 +1,25 @@
+{
+    "automod": {
+        "enabled": true,
+        "modules": {
+            "anti_kick": {
+                "enabled": true,
+                "min_account_age_days": 7,
+                "banned_words": []
+            },
+            "anti_link": {
+                "enabled": true,
+                "whitelist_roles": []
+            },
+            "anti_spam": {
+                "enabled": true,
+                "interval": 10,
+                "max_messages": 5
+            },
+            "logs": {
+                "enabled": true,
+                "channel_id": null
+            }
+        }
+    }
+}

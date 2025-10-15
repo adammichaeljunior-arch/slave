@@ -1,0 +1,21 @@
+{
+  "autoreplies": {
+    "1370982772688158805": {
+      "perms": "**reach level 10 or boost for pic perms!** {user}",
+      "764": "Please reframe from talking about com groups! {user}",
+      "nitro": "Check out <#1416929376204881981> we're hosting giveaways!"
+    }
+  },
+  "autoping": {
+    "1370982772688158805": {
+      "enabled": true,
+      "message": "Join our giveaways and chat in <#1415534409104494634> {user}",
+      "delay": 5,
+      "channel_id": 1422118333603647499
+    }
+  },
+  "authorized": [
+    1417725402511708210
+  ],
+  "prefixes": {}
+}

@@ -1,0 +1,98 @@
+{
+  "prefix": ".",
+  "autoreplies": {},
+  "autoping": {
+    "1370982772688158805": {
+      "enabled": true,
+      "channel_id": 1425393489956311041,
+      "delete_after": 5
+    }
+  },
+  "confession_channel": 1424431003581288640,
+  "voice_menus": {
+    "1370982772688158805": 1424540445416882177
+  },
+  "voice_hubs": {},
+  "mod_roles": {},
+  "auto_replies": {},
+  "autoreply_cooldowns": {},
+  "images_only": {
+    "1370982772688158805": [
+      1421828868146331710,
+      1422258813540761741
+    ]
+  },
+  "reaction_roles": {},
+  "self_roles": {},
+  "image_only_channels": [
+    1422258813540761741,
+    1421828868146331710
+  ],
+  "autokick": {
+    "1370982772688158805": {
+      "enabled": true,
+      "min_age_hours": 0,
+      "banned_words": [
+        "slittown knr slit cutsign 1919 764 nlm fed extort extortion dox doxxing doxxer d0x swat swatter swatting com comboy comgirl c0m ageplay ageplayer ageplaying ipgrabber cp molester molest nigger boss",
+        "slittown",
+        "knr",
+        "dox",
+        "ageplay",
+        "boss",
+        "nigger",
+        "slit",
+        "swat",
+        "com",
+        "cutsign",
+        "cp",
+        "molest",
+        "extort",
+        "extortion",
+        "nlm",
+        "1919",
+        "fed",
+        "comboy",
+        "comboss"
+      ]
+    }
+  },
+  "mod_log_channel": {
+    "1370982772688158805": 1425555129809109197
+  },
+  "automod": {
+    "1370982772688158805": {
+      "enabled": true,
+      "preview_mode": false,
+      "logs": {
+        "enabled": true,
+        "channel_id": null
+      },
+      "modules": {
+        "anti_kick": {
+          "enabled": true,
+          "min_account_age_seconds": 3600,
+          "banned_words": [],
+          "action": "kick"
+        },
+        "anti_link": {
+          "enabled": true,
+          "block_invites": true,
+          "block_urls": false,
+          "whitelist_roles": []
+        },
+        "anti_spam": {
+          "enabled": true,
+          "max_messages": 5,
+          "interval_seconds": 8,
+          "action": "timeout",
+          "timeout_seconds": 60
+        },
+        "auto_role": {
+          "enabled": false,
+          "role_id": null,
+          "delay_seconds": 5
+        }
+      }
+    }
+  }
+}
